@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background: #0b2c4d;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+.logo span {
+    font-size: 14px;
+    color: #ffcc00;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background: #ffcc00;
+    color: #0b2c4d;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+/* MENU DÉROULANT */
+.dropdown {
+    position: relative;
+}
+
+.submenu {
+    position: absolute;
+    top: 35px;
+    left: 0;
+    background: white;
+    list-style: none;
+    min-width: 220px;
+    border-radius: 8px;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.submenu a {
+    display: block;
+    padding: 12px;
+    color: #222;
+}
+
+.submenu a:hover {
+    background: #f1f1f1;
+}
+
+.dropdown:hover .submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    gap: 40px;
+    padding: 60px;
+    align-items: center;
+}
+
+.hero-text h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+}
+
+.buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0b2c4d;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.btn-secondary {
+    background: #ffcc00;
+    color: #0b2c4d;
+}
+
+.hero-image img {
+    max-width: 450px;
+    border-radius: 12px;
+}
+
+/* INFOS */
+.infos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 260px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+/* RDV */
+.rdv {
+    background: #0b2c4d;
+    color: white;
+    padding: 60px;
+    text-align: center;
+}
+
+.rdv form {
+    max-width: 500px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
+}
+
+.rdv input,
+.rdv select,
+.rdv textarea {
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+}
+
+.rdv button {
+    background: #ffcc00;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* AVIS */
+.avis {
+    padding: 60px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #0b2c4d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
